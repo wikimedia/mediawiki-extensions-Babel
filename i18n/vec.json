@@ -3,7 +3,8 @@
 		"authors": [
 			"Candalua",
 			"Fierodelveneto",
-			"Gloria sah"
+			"Gloria sah",
+			"Vajotwo"
 		]
 	},
 	"babel": "Babel utensa",
@@ -27,5 +28,24 @@
 	"babel-4-n": "Sta utensa cuà ła ga on conosimento cuazi [[$1|marełéngua]] de ła [[$2|łéngua vèneta]].",
 	"babel-5-n": "Sta utensa cuà ła ga on conosimento [[$1|profesionałe]] de ła [[$2|łéngua vèneta]].",
 	"babel-N-n": "Sto utente cuà el parla ła [[$2|łéngua vèneta]] [[$1|da co el xe nasesto]].",
-	"babel-footer": "Utense par łéngua"
+	"babel-footer": "Utense par łéngua",
+	"babel-template-params-category": "Pàjine che łe dòpara babel co paràmetri con nome",
+	"babel-template-params-category-desc": "Ła pàjina ła pasa un paràmetro nome=vałor a ła funsion del parser #babel. El conportamento de sti paràmetri [[phab:T327847|el podaria canbiar in un futuro visin]].",
+	"communityconfiguration-babel-title": "Babel",
+	"communityconfiguration-babel-description": "Personałiza łe categorie zenarae da ła funsion del parser #babel.",
+	"communityconfiguration-babel-babelcategorynames-label": "Nomi de łe categorie par liveło łenguìstego",
+	"communityconfiguration-babel-babelcategorynames-description": "I ełementi variàbiłi posìbiłi i xe: <code>%code%</code> (còdaze de ła łengua), <code>%wikiname%</code> (el nome de ła łengua inte ła łengua dei contegnùi de ła wiki) e <code>%nativename%</code> (el nome de ła łengua inte ła so łengua). Łasa vodo par dizativar.",
+	"communityconfiguration-babel-babelcategorynames-0-label": "Liveło 0",
+	"communityconfiguration-babel-babelcategorynames-1-label": "Liveło 1",
+	"communityconfiguration-babel-babelcategorynames-2-label": "Liveło 2",
+	"communityconfiguration-babel-babelcategorynames-3-label": "Liveło 3",
+	"communityconfiguration-babel-babelcategorynames-4-label": "Liveło 4",
+	"communityconfiguration-babel-babelcategorynames-5-label": "Liveło 5",
+	"communityconfiguration-babel-babelcategorynames-n-label": "Liveło N",
+	"communityconfiguration-babel-babelmaincategory-label": "Categoria prinsipałe",
+	"communityconfiguration-babel-babelmaincategory-description": "Nome de ła categoria prinsipałe (sensa liveło) par ogni łengua, a ła cuałe łe vien xontae tute łe utense de cueła łengua.",
+	"communityconfiguration-babel-babelmaincategory-help-text": "El aceta el steso formato de \"Nomi de łe categorie par liveło łenguìstego\" de sora.",
+	"communityconfiguration-babel-babeluseuserlanguage-control-label": "Dòpara ła łengua de l'utensa",
+	"communityconfiguration-babel-babeluseuserlanguage-help-text": "Se doparar ła łengua de l'interfasa de l'utensa par i mesaji de intestasion e piè de pàjina. Se falso (predefinìo), i sarà inte ła łengua dei contegnùi de ła pàjina. El motivo el xe che doparar ła łengua de l'interfasa de l'utensa el poł framentar ła cache del parser.",
+	"communityconfiguration-babel-babelautocreate-control-label": "Crea automaticamente łe categorie Babel"
 }
