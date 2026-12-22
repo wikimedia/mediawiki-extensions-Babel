@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+babel-summary": "ڄاݨو جو صارف کہیڑیاں زباناں ڄاݨدے",
+	"apihelp-query+babel-param-user": "او صارف جیندے بارے معلومات گھنݨی اے",
+	"apihelp-query+babel-example-1": "صارف <kbd>Example</kbd> کیتے Babel معلومات گھنو"
+}
