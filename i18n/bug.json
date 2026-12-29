@@ -6,7 +6,7 @@
 		]
 	},
 	"babel": "Imporomasi Babel pagguna",
-	"babel-footer-url": ":Katagori:Babel - Pagguna situruq basa",
+	"babel-footer-url": ":Rumpung:Babel - Pappaké situruq basana",
 	"babel-0": "Pagguna iyaé [[$1|déqgaga]] paddissengenna ilaleng [[$2|$3]] (iyaréga napahangngi tapi marejjing laddeq).",
 	"babel-1": "Pagguna iyaé napunnai paddissengeng [[$2|$3]] iya [[$1|mabbiyasa]].",
 	"babel-2": "Pagguna iyaé napunnai paddissengeng [[$2|$3]] iya [[$1|mattengnga-tengnga]]",
@@ -21,8 +21,8 @@
 	"babel-4-n": "Pagguna iyaé napunnai paddissengeng [[$2|basa Ugiq]] iya [[$1|pappada ugiq]].",
 	"babel-5-n": "Pagguna iyaé napunnai paddissengeng [[$2|basa Ugiq]] iya [[$1|mappanré ada]].",
 	"babel-N-n": "Iyaé paggunaé [[$1|mabbérékkada]] ilaleng [[$2|basa Ugiq]].",
-	"babel-template": "Accuwang:Pagguna $1",
-	"babel-footer": "ᨄᨁᨘᨊ ᨔᨗᨈᨘᨑᨘ ᨅᨔ",
+	"babel-template": "Accuang:Pappaké $1",
+	"babel-footer": "ᨄᨄᨀᨙ ᨔᨗᨈᨘᨑᨘ ᨅᨔᨊ",
 	"communityconfiguration-babel-babelcategorynames-0-label": "Tingkaq 0",
 	"communityconfiguration-babel-babelcategorynames-1-label": "Tingkaq 1",
 	"communityconfiguration-babel-babelcategorynames-2-label": "Tingkaq 2",
@@ -30,6 +30,6 @@
 	"communityconfiguration-babel-babelcategorynames-4-label": "Tingkaq 4",
 	"communityconfiguration-babel-babelcategorynames-5-label": "Tingkaq 5",
 	"communityconfiguration-babel-babelcategorynames-n-label": "Tingkaq N",
-	"communityconfiguration-babel-babelmaincategory-label": "Watang katagori",
-	"communityconfiguration-babel-babeluseuserlanguage-control-label": "Pakéi basa pagguna"
+	"communityconfiguration-babel-babelmaincategory-label": "Watang rrumpung",
+	"communityconfiguration-babel-babeluseuserlanguage-control-label": "Pakéi basa pappaké"
 }
